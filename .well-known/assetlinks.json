@@ -1,4 +1,34 @@
-[
+[{
+  "relation": ["delegate_permission/common.get_login_creds"],
+  "target": {
+    "namespace": "web",
+    "site": "https://payme.uz"
+  }
+},
+  {
+    "relation": ["delegate_permission/common.get_login_creds","delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "uz.dida.payme",
+      "sha256_cert_fingerprints": [
+        "5B:24:49:21:4C:5B:66:16:2B:33:80:20:92:66:CB:31:CA:E5:43:6C:AB:A5:3C:6D:5A:4C:2D:F3:E6:B8:AE:4F",
+        "5D:8D:66:38:34:3A:76:A8:88:CE:19:3C:B2:DF:F5:1F:B0:32:BE:84:BA:AB:E2:EA:6F:A2:F6:64:9F:6E:71:3D",
+        "CB:E6:47:3B:B0:03:F4:C6:40:EC:A0:CE:02:D5:8A:BA:14:0A:CC:24:D1:39:1A:62:D9:26:57:F2:77:DF:2E:E2"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.get_login_creds","delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "uz.dida.p2me",
+      "sha256_cert_fingerprints": [
+        "5B:24:49:21:4C:5B:66:16:2B:33:80:20:92:66:CB:31:CA:E5:43:6C:AB:A5:3C:6D:5A:4C:2D:F3:E6:B8:AE:4F",
+        "5D:8D:66:38:34:3A:76:A8:88:CE:19:3C:B2:DF:F5:1F:B0:32:BE:84:BA:AB:E2:EA:6F:A2:F6:64:9F:6E:71:3D",
+        "CB:E6:47:3B:B0:03:F4:C6:40:EC:A0:CE:02:D5:8A:BA:14:0A:CC:24:D1:39:1A:62:D9:26:57:F2:77:DF:2E:E2"
+      ]
+    }
+  },
   {
     "relation": ["delegate_permission/common.get_login_creds","delegate_permission/common.handle_all_urls"],
     "target": {
